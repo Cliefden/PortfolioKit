@@ -25,6 +25,8 @@ essentials are repeated below.
 > Apps with a native `Form`/`List` settings screen keep their own rows and adopt
 > only the list-agnostic pieces (`Bundle.versionAndBuild`, `LegalLinks`,
 > `PortfolioSettings`, `DeleteAccountView` as a pushed screen).
+> **`MoreFromUsSection` is the exception:** it is a native `Section` of plain
+> rows, made for a `Form`/`List`.
 
 ## What's in it — PortfolioKit (UI)
 
@@ -59,6 +61,33 @@ Higher-level, ready-to-drop pieces:
   `appearance` + `hapticsEnabled` — use directly or copy for app-specific stores.
 - **`AppearancePicker`** + **`ColorSchemePreference`** — segmented light/dark/system
   picker feeding `.preferredColorScheme` (platform-default style on watchOS).
+
+### More from us (cross-promotion)
+
+- **`PortfolioApp`** — the catalog of sibling apps: `id` (crawik.com slug),
+  `name` (verbatim), `pitch` (localized from the package catalog), `appStoreID`
+  (`UInt64`), `systemImage` + `tint` for the icon tile (no remote images — the
+  package does no networking). Built in: `.lunker`, `.sextant`, `.otta`,
+  `.equinox`, in that order as `PortfolioApp.all`.
+  `PortfolioApp.siblings(of:in:)` drops the current app (case-insensitive);
+  `appStoreURL` is `itms-apps://apps.apple.com/app/id<ID>`, `webURL` the https
+  page, `storeURL` the one this platform opens.
+- **`MoreFromUsSection(excluding:apps:title:presentation:onOpen:)`** — a native
+  `Section` ("More from us") with one plain row per sibling: icon tile, name,
+  pitch, `arrow.up.right`. A tap calls `onOpen(app)` first — send your own
+  telemetry there; PortfolioKit has no analytics dependency — then shows the
+  App Store page: an `SKOverlay` banner on iOS (`presentation: .automatic`), the
+  store URL elsewhere or with `.storeLink`. Renders nothing if no app is left.
+  **`MoreFromUsRows(apps:presentation:onOpen:)`** is the rows without the
+  section.
+
+  ```swift
+  Form {
+      MoreFromUsSection(excluding: PortfolioApp.sextant.id) { app in
+          Telemetry.signal("moreFromUs.opened", ["app": app.id])
+      }
+  }
+  ```
 
 ### Paywall pieces
 
@@ -389,7 +418,8 @@ PortfolioKit ships its own `Resources/Localizable.xcstrings` (en source; sv, de,
 fr, es, ar, da, it, ja, ko, nb, nl, pl, pt-BR, ru, zh-Hans, all marked *needs
 review*) resolved via `Bundle.module`, so built-in copy
 ("Version", "Privacy Policy", "Restore Purchases", the delete-account flow, the
-paywall period/trial copy and renewal disclosure, "Open Settings", "Continue", …)
+paywall period/trial copy and renewal disclosure, "Open Settings", "Continue",
+"More from us" and the sibling-app pitches, …)
 is translated without the app carrying those keys. Period lengths ("%lld days",
 …) use plural variations. `PortfolioCore` has no catalog: its only user-visible
 text comes from system formatters, so it follows the locale automatically.
@@ -508,6 +538,11 @@ Wire the settings store at the app entry point:
 Tagged releases; apps depend on it by URL + version (CI-safe — resolvable in Xcode
 Cloud, unlike a sibling local path). Use `Add Local…` only for local development,
 never in a committed project.
+
+**Unreleased** — `PortfolioApp` catalog (Lunker, Sextant, Otta, Equinox) and
+`MoreFromUsSection` / `MoreFromUsRows` for a "More from us" settings section
+(`SKOverlay` on iOS, `onOpen` hook for app telemetry). New strings in the
+package catalog (all 15 languages, *needs review*). Additive.
 
 **0.3.2 (2026-11-26)** — `WatchLink` gains `onActivationComplete` (fires
 after every activation attempt, after the stored context was delivered) and
