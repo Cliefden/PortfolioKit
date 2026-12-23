@@ -40,6 +40,24 @@
             "value": "%@ aktiv"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ aktiivinen"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ सक्रिय"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ aktif"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "needs_review",
@@ -86,6 +104,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "%@ активна"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ ใช้งานอยู่"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ etkin"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ đang hoạt động"
           }
         },
         "zh-Hans": {
@@ -135,6 +171,24 @@
             "value": "%1$@ gratis, derefter %2$@"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%1$@ ilmaiseksi, sitten %2$@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%1$@ मुफ़्त, फिर %2$@"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%1$@ gratis, lalu %2$@"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "needs_review",
@@ -181,6 +235,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "%1$@ бесплатно, затем %2$@"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ฟรี %1$@ จากนั้น %2$@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%1$@ ücretsiz, sonra %2$@"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Miễn phí %1$@, sau đó %2$@"
           }
         },
         "zh-Hans": {
@@ -345,6 +417,54 @@
             }
           }
         },
+        "fi": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld päivä"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld päivää"
+                }
+              }
+            }
+          }
+        },
+        "hi": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld दिन"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld दिन"
+                }
+              }
+            }
+          }
+        },
+        "id": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld hari"
+                }
+              }
+            }
+          }
+        },
         "it": {
           "variations": {
             "plural": {
@@ -496,6 +616,48 @@
                 "stringUnit": {
                   "state": "needs_review",
                   "value": "%lld дня"
+                }
+              }
+            }
+          }
+        },
+        "th": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld วัน"
+                }
+              }
+            }
+          }
+        },
+        "tr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld gün"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld gün"
+                }
+              }
+            }
+          }
+        },
+        "vi": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld ngày"
                 }
               }
             }
@@ -669,6 +831,54 @@
             }
           }
         },
+        "fi": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld kuukausi"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld kuukautta"
+                }
+              }
+            }
+          }
+        },
+        "hi": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld महीना"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld महीने"
+                }
+              }
+            }
+          }
+        },
+        "id": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld bulan"
+                }
+              }
+            }
+          }
+        },
         "it": {
           "variations": {
             "plural": {
@@ -820,6 +1030,48 @@
                 "stringUnit": {
                   "state": "needs_review",
                   "value": "%lld месяца"
+                }
+              }
+            }
+          }
+        },
+        "th": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld เดือน"
+                }
+              }
+            }
+          }
+        },
+        "tr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld ay"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld ay"
+                }
+              }
+            }
+          }
+        },
+        "vi": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld tháng"
                 }
               }
             }
@@ -993,6 +1245,54 @@
             }
           }
         },
+        "fi": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld viikko"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld viikkoa"
+                }
+              }
+            }
+          }
+        },
+        "hi": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld सप्ताह"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld सप्ताह"
+                }
+              }
+            }
+          }
+        },
+        "id": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld minggu"
+                }
+              }
+            }
+          }
+        },
         "it": {
           "variations": {
             "plural": {
@@ -1144,6 +1444,48 @@
                 "stringUnit": {
                   "state": "needs_review",
                   "value": "%lld недели"
+                }
+              }
+            }
+          }
+        },
+        "th": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld สัปดาห์"
+                }
+              }
+            }
+          }
+        },
+        "tr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld hafta"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld hafta"
+                }
+              }
+            }
+          }
+        },
+        "vi": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld tuần"
                 }
               }
             }
@@ -1317,6 +1659,54 @@
             }
           }
         },
+        "fi": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld vuosi"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld vuotta"
+                }
+              }
+            }
+          }
+        },
+        "hi": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld वर्ष"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld वर्ष"
+                }
+              }
+            }
+          }
+        },
+        "id": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld tahun"
+                }
+              }
+            }
+          }
+        },
         "it": {
           "variations": {
             "plural": {
@@ -1473,6 +1863,48 @@
             }
           }
         },
+        "th": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld ปี"
+                }
+              }
+            }
+          }
+        },
+        "tr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld yıl"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld yıl"
+                }
+              }
+            }
+          }
+        },
+        "vi": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld năm"
+                }
+              }
+            }
+          }
+        },
         "zh-Hans": {
           "variations": {
             "plural": {
@@ -1527,6 +1959,24 @@
             "value": "Om"
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tietoja"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "परिचय"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mengenai"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "needs_review",
@@ -1575,6 +2025,24 @@
             "value": "О приложении"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "เกี่ยวกับ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hakkında"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Giới thiệu"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -1620,6 +2088,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Udseende"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ulkoasu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "दिखावट"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tampilan"
           }
         },
         "it": {
@@ -1670,6 +2156,24 @@
             "value": "Оформление"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ลักษณะที่ปรากฏ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Görünüm"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Giao diện"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -1715,6 +2219,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Annuller"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kumoa"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रद्द करें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Batalkan"
           }
         },
         "it": {
@@ -1765,6 +2287,24 @@
             "value": "Отменить"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ยกเลิก"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Vazgeç"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hủy"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -1810,6 +2350,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Gratis adgang."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ilmainen käyttöoikeus."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मुफ़्त ऐक्सेस।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Akses gratis."
           }
         },
         "it": {
@@ -1860,6 +2418,24 @@
             "value": "Бесплатный доступ."
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "สิทธิ์เข้าใช้งานฟรี"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ücretsiz erişim."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Quyền truy cập miễn phí."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -1905,6 +2481,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Bekræft"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Vahvista"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "पुष्टि करें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Konfirmasi"
           }
         },
         "it": {
@@ -1955,6 +2549,24 @@
             "value": "Подтвердить"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ยืนยัน"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Onayla"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Xác nhận"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -2000,6 +2612,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Fortsæt"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Jatka"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "जारी रखें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lanjutkan"
           }
         },
         "it": {
@@ -2050,6 +2680,24 @@
             "value": "Продолжить"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ดำเนินการต่อ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Devam"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tiếp tục"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -2095,6 +2743,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Mørk"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tumma"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "डार्क"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Gelap"
           }
         },
         "it": {
@@ -2145,6 +2811,24 @@
             "value": "Тёмное"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "มืด"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Koyu"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tối"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -2190,6 +2874,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "dag"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "päivä"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "दिन"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "hari"
           }
         },
         "it": {
@@ -2240,6 +2942,24 @@
             "value": "день"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "วัน"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "gün"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ngày"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -2286,6 +3006,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Slet konto"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Poista tili"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "खाता डिलीट करें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hapus Akun"
           }
         },
         "it": {
@@ -2336,6 +3074,24 @@
             "value": "Удалить аккаунт"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ลบบัญชี"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesabı Sil"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Xóa tài khoản"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -2381,6 +3137,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Vil du slette din konto? Det kan ikke fortrydes."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Poistetaanko tilisi? Tätä ei voi kumota."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "क्या आप अपना खाता डिलीट करना चाहते हैं? इसे पहले जैसा नहीं किया जा सकता।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hapus akun Anda? Tindakan ini tidak dapat diurungkan."
           }
         },
         "it": {
@@ -2431,6 +3205,24 @@
             "value": "Удалить аккаунт? Это действие нельзя отменить."
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ต้องการลบบัญชีของคุณใช่หรือไม่ คุณจะไม่สามารถเลิกทำได้"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesabınız silinsin mi? Bu işlem geri alınamaz."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Xóa tài khoản của bạn? Không thể hoàn tác thao tác này."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -2476,6 +3268,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Sletning af din konto opsiger ikke et App Store-abonnement. Opsig det separat under Indstillinger ▸ dit navn ▸ Abonnementer."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tilin poistaminen ei peru App Storen tilausta. Peru se erikseen kohdassa Asetukset ▸ oma nimesi ▸ Tilaukset."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अपना खाता डिलीट करने से App Store सब्सक्रिप्शन रद्द नहीं होता। इसे सेटिंग्स ▸ आपका नाम ▸ सब्सक्रिप्शन में अलग से रद्द करें।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Menghapus akun Anda tidak membatalkan langganan App Store. Batalkan secara terpisah di Pengaturan ▸ nama Anda ▸ Langganan."
           }
         },
         "it": {
@@ -2526,6 +3336,24 @@
             "value": "Удаление аккаунта не отменяет подписку App Store. Отмените её отдельно в «Настройки» ▸ ваше имя ▸ «Подписки»."
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "การลบบัญชีของคุณไม่ได้ยกเลิกการสมัครรับ App Store โปรดยกเลิกแยกต่างหากใน การตั้งค่า ▸ ชื่อของคุณ ▸ การสมัครรับ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesabınızı silmek App Store aboneliğini iptal etmez. Aboneliği Ayarlar ▸ adınız ▸ Abonelikler bölümünden ayrıca iptal edin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Việc xóa tài khoản không hủy gói đăng ký App Store. Hãy hủy riêng trong Cài đặt ▸ tên của bạn ▸ Đăng ký."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -2571,6 +3399,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Jagttider og en privat jagtlog"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Metsästysajat ja yksityinen metsästyspäiväkirja"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "शिकार का समय और निजी शिकार लॉग"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Waktu berburu dan log berburu pribadi"
           }
         },
         "it": {
@@ -2621,6 +3467,24 @@
             "value": "Время охоты и личный охотничий журнал"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "เวลาล่าสัตว์และบันทึกการล่าส่วนตัว"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Av saatleri ve kişisel av günlüğü"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Giờ săn bắn và nhật ký săn bắn riêng tư"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -2667,6 +3531,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Jeg forstår"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ymmärrän"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "मुझे समझ आ गया"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Saya mengerti"
           }
         },
         "it": {
@@ -2717,6 +3599,24 @@
             "value": "Понятно"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ฉันเข้าใจแล้ว"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Anlıyorum"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tôi hiểu"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -2762,6 +3662,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Lys"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Vaalea"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "लाइट"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Terang"
           }
         },
         "it": {
@@ -2812,6 +3730,24 @@
             "value": "Светлое"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "สว่าง"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Açık"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sáng"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -2857,6 +3793,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Administrer på nettet"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hallitse verkossa"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "वेब पर प्रबंधित करें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kelola di web"
           }
         },
         "it": {
@@ -2907,6 +3861,24 @@
             "value": "Управлять в веб-версии"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "จัดการบนเว็บ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Web'de yönet"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Quản lý trên web"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -2952,6 +3924,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Administrer abonnement"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hallitse tilausta"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सब्सक्रिप्शन प्रबंधित करें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kelola Langganan"
           }
         },
         "it": {
@@ -3002,6 +3992,24 @@
             "value": "Управлять подпиской"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "จัดการการสมัครรับ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aboneliği Yönet"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Quản lý gói đăng ký"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -3047,6 +4055,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "måned"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "kuukausi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "महीना"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "bulan"
           }
         },
         "it": {
@@ -3097,6 +4123,24 @@
             "value": "месяц"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "เดือน"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ay"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "tháng"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -3143,6 +4187,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Mere fra os"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lisää meiltä"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "हमारे अन्य ऐप्स"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lainnya dari kami"
           }
         },
         "it": {
@@ -3193,6 +4255,24 @@
             "value": "Другие наши приложения"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "แอปอื่นๆ จากเรา"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Diğer uygulamalarımız"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ứng dụng khác của chúng tôi"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -3239,6 +4319,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Ikke nu"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ei nyt"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अभी नहीं"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Jangan Sekarang"
           }
         },
         "it": {
@@ -3289,6 +4387,24 @@
             "value": "Не сейчас"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ไม่ใช่ตอนนี้"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Şimdi Değil"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Không phải bây giờ"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -3331,6 +4447,24 @@
           }
         },
         "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "OK"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "OK"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ठीक है"
+          }
+        },
+        "id": {
           "stringUnit": {
             "state": "needs_review",
             "value": "OK"
@@ -3384,6 +4518,24 @@
             "value": "ОК"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ตกลง"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tamam"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "OK"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -3429,6 +4581,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Åbn indstillinger"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Avaa Asetukset"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सेटिंग्स खोलें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Buka Pengaturan"
           }
         },
         "it": {
@@ -3479,6 +4649,24 @@
             "value": "Открыть настройки"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "เปิดการตั้งค่า"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ayarlar'ı Aç"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mở Cài đặt"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -3524,6 +4712,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Åbner App Store."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Avaa App Storen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "App Store खोलता है।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Membuka App Store."
           }
         },
         "it": {
@@ -3574,6 +4780,24 @@
             "value": "Открывает App Store."
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "เปิด App Store"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "App Store'u açar."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mở App Store."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -3620,6 +4844,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Betalingen trækkes fra din Apple-konto, når købet bekræftes. Abonnementet fornyes automatisk, medmindre det opsiges mindst 24 timer før udløbet af den aktuelle periode. Administrer eller opsig det i indstillingerne for din App Store-konto."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Maksu veloitetaan Apple-tililtäsi, kun osto vahvistetaan. Tilaus uusiutuu automaattisesti, ellei sitä peruta vähintään 24 tuntia ennen nykyisen jakson päättymistä. Voit hallita tilausta tai perua sen App Store -tilisi asetuksissa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ख़रीदारी की पुष्टि होने पर भुगतान आपके Apple खाते से लिया जाता है। सब्सक्रिप्शन अपने आप रिन्यू होता है, जब तक कि मौजूदा अवधि खत्म होने से कम से कम 24 घंटे पहले उसे रद्द न किया जाए। इसे अपनी App Store खाता सेटिंग्स में प्रबंधित करें या रद्द करें।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pembayaran akan dibebankan ke Akun Apple Anda saat pembelian dikonfirmasi. Langganan diperpanjang secara otomatis kecuali dibatalkan setidaknya 24 jam sebelum akhir periode saat ini. Kelola atau batalkan langganan di pengaturan akun App Store Anda."
           }
         },
         "it": {
@@ -3670,6 +4912,24 @@
             "value": "Оплата списывается с вашего Аккаунта Apple при подтверждении покупки. Подписка продлевается автоматически, если её не отменить как минимум за 24 часа до окончания текущего периода. Управлять подпиской или отменить её можно в настройках учётной записи App Store."
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ระบบจะเรียกเก็บเงินจากบัญชี Apple ของคุณเมื่อยืนยันการซื้อ การสมัครรับจะต่ออายุโดยอัตโนมัติ เว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบปัจจุบัน คุณสามารถจัดการหรือยกเลิกได้ในการตั้งค่าบัญชี App Store ของคุณ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ödeme, satın alma onaylandığında Apple Hesabınızdan tahsil edilir. Abonelik, geçerli dönemin bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir. Aboneliği App Store hesap ayarlarınızdan yönetebilir veya iptal edebilirsiniz."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Khoản thanh toán sẽ được tính vào Tài khoản Apple của bạn khi xác nhận mua. Gói đăng ký tự động gia hạn trừ khi được hủy ít nhất 24 giờ trước khi kết thúc kỳ hiện tại. Quản lý hoặc hủy gói đăng ký trong cài đặt tài khoản App Store của bạn."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -3716,6 +4976,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "pr. %@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "per %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "प्रति %@"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "per %@"
           }
         },
         "it": {
@@ -3766,6 +5044,24 @@
             "value": "за %@"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ต่อ%@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ başına"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "mỗi %@"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -3812,6 +5108,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Privatlivspolitik"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tietosuojakäytäntö"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "गोपनीयता नीति"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kebijakan Privasi"
           }
         },
         "it": {
@@ -3862,6 +5176,24 @@
             "value": "Политика конфиденциальности"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "นโยบายความเป็นส่วนตัว"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Gizlilik Politikası"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chính sách quyền riêng tư"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -3907,6 +5239,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Gendan køb"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Palauta ostot"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ख़रीदारियाँ रीस्टोर करें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pulihkan Pembelian"
           }
         },
         "it": {
@@ -3957,6 +5307,24 @@
             "value": "Восстановить покупки"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "กู้คืนการซื้อ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Satın Alınanları Geri Yükle"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Khôi phục giao dịch mua"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -4002,6 +5370,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Solunare fisketider for dine pladser"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Solunaariset kalastusajat kalapaikoillesi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपकी जगहों के लिए सोलुनर मछली पकड़ने का समय"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Waktu memancing solunar untuk tempat Anda"
           }
         },
         "it": {
@@ -4052,6 +5438,24 @@
             "value": "Солунарное время клёва для ваших мест"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "เวลาตกปลาตามดวงอาทิตย์และดวงจันทร์สำหรับจุดตกปลาของคุณ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Av noktalarınız için solunar balıkçılık saatleri"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Giờ câu cá theo mặt trời và mặt trăng cho các điểm câu của bạn"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -4098,6 +5502,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Solopgang, solnedgang og månefaser for ethvert sted"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Auringonnousu, -lasku ja kuun vaiheet missä tahansa"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "किसी भी जगह के लिए सूर्योदय, सूर्यास्त और चंद्र कलाएँ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Matahari terbit, terbenam, dan fase bulan di mana saja"
           }
         },
         "it": {
@@ -4148,6 +5570,24 @@
             "value": "Восход, закат и фазы Луны для любого места"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "เวลาพระอาทิตย์ขึ้น พระอาทิตย์ตก และข้างขึ้นข้างแรมของทุกสถานที่"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Her yer için gün doğumu, gün batımı ve ay evreleri"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bình minh, hoàng hôn và tuần trăng cho mọi địa điểm"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -4194,6 +5634,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Support"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tuki"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सहायता"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Dukungan"
           }
         },
         "it": {
@@ -4244,6 +5702,24 @@
             "value": "Поддержка"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "บริการช่วยเหลือ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Destek"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hỗ trợ"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -4289,6 +5765,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "System"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Järjestelmä"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सिस्टम"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sistem"
           }
         },
         "it": {
@@ -4339,6 +5833,24 @@
             "value": "Системное"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ระบบ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sistem"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hệ thống"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -4384,6 +5896,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Brugsbetingelser"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Käyttöehdot"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "उपयोग की शर्तें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ketentuan Penggunaan"
           }
         },
         "it": {
@@ -4434,6 +5964,24 @@
             "value": "Условия использования"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ข้อกำหนดการใช้งาน"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kullanım Koşulları"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Điều khoản sử dụng"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -4479,6 +6027,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Dette sletter permanent din konto og alle tilknyttede data. Det kan ikke fortrydes."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tämä poistaa pysyvästi tilisi ja kaikki siihen liittyvät tiedot. Tätä ei voi kumota."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "इससे आपका खाता और उससे जुड़ा सारा डेटा स्थायी रूप से डिलीट हो जाएगा। इसे पहले जैसा नहीं किया जा सकता।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tindakan ini akan menghapus akun Anda dan semua data terkait secara permanen. Tindakan ini tidak dapat diurungkan."
           }
         },
         "it": {
@@ -4529,6 +6095,24 @@
             "value": "Ваш аккаунт и все связанные с ним данные будут удалены безвозвратно. Это действие нельзя отменить."
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "การดำเนินการนี้จะลบบัญชีของคุณและข้อมูลที่เกี่ยวข้องทั้งหมดอย่างถาวร คุณจะไม่สามารถเลิกทำได้"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bu işlem hesabınızı ve ilişkili tüm verileri kalıcı olarak siler. Bu işlem geri alınamaz."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Thao tác này sẽ xóa vĩnh viễn tài khoản của bạn và mọi dữ liệu liên quan. Không thể hoàn tác thao tác này."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -4574,6 +6158,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Dette slettes"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Poistettavat kohteet"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "यह डिलीट होगा"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Yang akan dihapus"
           }
         },
         "it": {
@@ -4624,6 +6226,24 @@
             "value": "Будет удалено"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "รายการที่จะถูกลบ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Silinecekler"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sẽ xóa"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -4669,6 +6289,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Skriv %@ for at bekræfte."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Vahvista kirjoittamalla %@."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "पुष्टि करने के लिए %@ टाइप करें।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ketik %@ untuk mengonfirmasi."
           }
         },
         "it": {
@@ -4719,6 +6357,24 @@
             "value": "Введите %@ для подтверждения."
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ป้อน %@ เพื่อยืนยัน"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Onaylamak için %@ yazın."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nhập %@ để xác nhận."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -4764,6 +6420,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Lås op for alt med %@."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kaikki ominaisuudet käyttöön: %@."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ के साथ सब कुछ अनलॉक करें।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Buka semua fitur dengan %@."
           }
         },
         "it": {
@@ -4814,6 +6488,24 @@
             "value": "Откройте все возможности с %@."
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ปลดล็อกทุกอย่างด้วย %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ ile her şeyin kilidini açın."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mở khóa mọi tính năng với %@."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -4859,6 +6551,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Opgrader til %@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Päivitä: %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ में अपग्रेड करें"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tingkatkan ke %@"
           }
         },
         "it": {
@@ -4909,6 +6619,24 @@
             "value": "Перейти на %@"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "อัปเกรดเป็น %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ sürümüne yükselt"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nâng cấp lên %@"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -4954,6 +6682,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Version"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Versio"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "संस्करण"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Versi"
           }
         },
         "it": {
@@ -5004,6 +6750,24 @@
             "value": "Версия"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "เวอร์ชั่น"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sürüm"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Phiên bản"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -5049,6 +6813,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "uge"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "viikko"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सप्ताह"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "minggu"
           }
         },
         "it": {
@@ -5099,6 +6881,24 @@
             "value": "неделя"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "สัปดาห์"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "hafta"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "tuần"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -5145,6 +6945,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Vind, tidevand og logbog for sejlere"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tuuli, vuorovedet ja lokikirja purjehtijoille"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "नाविकों के लिए हवा, ज्वार-भाटा और लॉगबुक"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Angin, pasang surut, dan buku log untuk pelaut"
           }
         },
         "it": {
@@ -5195,6 +7013,24 @@
             "value": "Ветер, приливы и судовой журнал для яхтсменов"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ลม น้ำขึ้นน้ำลง และสมุดบันทึกการเดินเรือสำหรับนักแล่นเรือใบ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Denizciler için rüzgâr, gelgit ve seyir defteri"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Gió, thủy triều và nhật ký hải trình cho người đi thuyền buồm"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -5241,6 +7077,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "år"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "vuosi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "वर्ष"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "tahun"
           }
         },
         "it": {
@@ -5291,6 +7145,24 @@
             "value": "год"
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ปี"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "yıl"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "năm"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -5337,6 +7209,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Dit abonnement er aktivt."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tilauksesi on voimassa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "आपका सब्सक्रिप्शन सक्रिय है।"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Langganan Anda aktif."
           }
         },
         "it": {
@@ -5387,6 +7277,24 @@
             "value": "Ваша подписка активна."
           }
         },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "การสมัครรับของคุณใช้งานอยู่"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aboneliğiniz etkin."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Gói đăng ký của bạn đang hoạt động."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "needs_review",
@@ -5432,6 +7340,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "≈ %@ om måneden"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "≈ %@ kuukaudessa"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "≈ %@ प्रति माह"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "≈ %@ per bulan"
           }
         },
         "it": {
@@ -5480,6 +7406,24 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "≈ %@ в месяц"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "≈ %@ ต่อเดือน"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "≈ ayda %@"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "≈ %@ mỗi tháng"
           }
         },
         "zh-Hans": {

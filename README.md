@@ -437,8 +437,9 @@ let container = try SwiftDataRecovery.makeContainer(
 ## Localization
 
 PortfolioKit ships its own `Resources/Localizable.xcstrings` (en source; sv, de,
-fr, es, ar, da, it, ja, ko, nb, nl, pl, pt-BR, ru, zh-Hans, all marked *needs
-review*) resolved via `Bundle.module`, so built-in copy
+fr, es, ar, da, fi, hi, id, it, ja, ko, nb, nl, pl, pt-BR, ru, th, tr, vi,
+zh-Hans — the portfolio's standard 22 — all marked *needs review*) resolved via
+`Bundle.module`, so built-in copy
 ("Version", "Privacy Policy", "Restore Purchases", the delete-account flow, the
 paywall period/trial copy and renewal disclosure, "Open Settings", "Continue",
 "More from us" and the sibling-app pitches, …)
@@ -561,14 +562,17 @@ Tagged releases; apps depend on it by URL + version (CI-safe — resolvable in X
 Cloud, unlike a sibling local path). Use `Add Local…` only for local development,
 never in a committed project.
 
-**Unreleased** — `PortfolioApp` catalog (Lunker, Sextant, Otta, Equinox) and
-`MoreFromUsSection` / `MoreFromUsRows` for a "More from us" settings section
+**0.4.1 (2026-12-23)** — Form-native settings rows: `VersionFormRow`,
+`LegalLinkFormRows`, the `LegalLink` enum and `LegalLinks.url(for:)`, for apps
+whose settings screen is a `Form`/`List` (Lunker, Sextant, Otta, Equinox). They
+reuse existing catalog strings; no new ones. The package catalog also gains fi,
+hi, id, th, tr and vi for every built-in string (*needs review*), completing
+the standard 22 languages. Additive.
+
+**0.4.0 (2026-12-22)** — `PortfolioApp` catalog (Lunker, Sextant, Otta, Equinox)
+and `MoreFromUsSection` / `MoreFromUsRows` for a "More from us" settings section
 (`SKOverlay` on iOS, `onOpen` hook for app telemetry). New strings in the
 package catalog (all 15 languages, *needs review*). Additive.
-Form-native settings rows: `VersionFormRow`, `LegalLinkFormRows`, the
-`LegalLink` enum and `LegalLinks.url(for:)`, for apps whose settings screen is
-a `Form`/`List` (Lunker, Sextant, Otta, Equinox). They reuse existing catalog
-strings; no new ones. Additive.
 
 **0.3.2 (2026-11-26)** — `WatchLink` gains `onActivationComplete` (fires
 after every activation attempt, after the stored context was delivered) and
