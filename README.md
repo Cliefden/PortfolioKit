@@ -24,9 +24,10 @@ essentials are repeated below.
 > style), **not** inside a `Form`/`List` (where the surfaces would double-inset).
 > Apps with a native `Form`/`List` settings screen keep their own rows and adopt
 > only the list-agnostic pieces (`Bundle.versionAndBuild`, `LegalLinks`,
-> `PortfolioSettings`, `DeleteAccountView` as a pushed screen).
-> **`MoreFromUsSection` is the exception:** it is a native `Section` of plain
-> rows, made for a `Form`/`List`.
+> `PortfolioSettings`, `DeleteAccountView` as a pushed screen), plus the
+> Form-native rows: **`VersionFormRow`** and **`LegalLinkFormRows`** (below).
+> **`MoreFromUsSection`** is likewise a native `Section` of plain rows, made for
+> a `Form`/`List`.
 
 ## What's in it — PortfolioKit (UI)
 
@@ -40,6 +41,27 @@ Building blocks (genericized from Contrarian, themeable via `PortfolioSettingsTh
   default) and a tappable external-link row with the `arrow.up.right` convention.
 - **`Bundle.versionAndBuild`** / `appVersion` / `buildNumber` — the About-row version
   string, previously duplicated across ~8 apps.
+
+Form-native rows (no card surface; put them in your own `Section` next to your
+own rows):
+
+- **`VersionFormRow(_:systemImage:bundle:)`** — `LabeledContent` row: localized
+  "Version" and `versionAndBuild`, optional SF Symbol.
+- **`LegalLinkFormRows(_:links:showsIcons:)`** — one `Link` row per
+  **`LegalLink`** (`.support`, `.privacyPolicy`, `.termsOfUse`; that order by
+  default), titles from the package catalog, `Label` icons by default
+  (`questionmark.circle`, `hand.raised`, `doc.text`). A missing support URL is
+  skipped. `LegalLinks.url(for:)` gives the URL of one link.
+
+  ```swift
+  Form {
+      Section("About") {
+          VersionFormRow()
+          LegalLinkFormRows(.sextant, showsIcons: false)
+          ReportIssueRow()          // the app's own rows stay
+      }
+  }
+  ```
 
 Higher-level, ready-to-drop pieces:
 
@@ -540,12 +562,17 @@ Tagged releases; apps depend on it by URL + version (CI-safe — resolvable in X
 Cloud, unlike a sibling local path). Use `Add Local…` only for local development,
 never in a committed project.
 
-**Unreleased** — `PortfolioApp` catalog (Lunker, Sextant, Otta, Equinox) and
-`MoreFromUsSection` / `MoreFromUsRows` for a "More from us" settings section
+**0.4.1 (2026-12-23)** — Form-native settings rows: `VersionFormRow`,
+`LegalLinkFormRows`, the `LegalLink` enum and `LegalLinks.url(for:)`, for apps
+whose settings screen is a `Form`/`List` (Lunker, Sextant, Otta, Equinox). They
+reuse existing catalog strings; no new ones. The package catalog also gains fi,
+hi, id, th, tr and vi for every built-in string (*needs review*), completing
+the standard 22 languages. Additive.
+
+**0.4.0 (2026-12-22)** — `PortfolioApp` catalog (Lunker, Sextant, Otta, Equinox)
+and `MoreFromUsSection` / `MoreFromUsRows` for a "More from us" settings section
 (`SKOverlay` on iOS, `onOpen` hook for app telemetry). New strings in the
-package catalog (*needs review*). The package catalog also gains fi, hi, id,
-th, tr and vi for every built-in string (*needs review*), completing the
-standard 22 languages. Additive.
+package catalog (all 15 languages, *needs review*). Additive.
 
 **0.3.2 (2026-11-26)** — `WatchLink` gains `onActivationComplete` (fires
 after every activation attempt, after the stored context was delivered) and
