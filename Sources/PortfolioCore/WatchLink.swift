@@ -89,6 +89,10 @@ public final class WatchLink: NSObject {
     @ObservationIgnored private var inbox: [[String: Any]] = []
     @ObservationIgnored private var outbox: [(message: [String: Any], reliable: Bool)] = []
     @ObservationIgnored private var pendingContext: [String: Any]?
+    /// `pendingContext` came from `updateContext(_:replacing: true)`.
+    @ObservationIgnored private var pendingReplaces = false
+    /// The merge base for `updateContext`. Seeded on activation from the
+    /// context the system kept from the last launch (`WatchContextSeed`).
     @ObservationIgnored private var lastSentContext: [String: Any] = [:]
 
     override private init() {
@@ -120,6 +124,8 @@ public final class WatchLink: NSObject {
         var context = replacing ? [:] : (pendingContext ?? lastSentContext)
         context.merge(values) { _, new in new }
         context[Self.sentAtKey] = Date().timeIntervalSince1970
+        // A merge onto a pending replacement is still a replacement.
+        pendingReplaces = replacing || (pendingContext != nil && pendingReplaces)
         pendingContext = context
         if session.activationState == .activated {
             flushContext()
@@ -139,6 +145,7 @@ public final class WatchLink: NSObject {
             try session.updateApplicationContext(context)
             lastSentContext = context
             pendingContext = nil
+            pendingReplaces = false
         } catch {
             lastError = error.localizedDescription
             onError?("updateContext", error)
@@ -204,7 +211,8 @@ public final class WatchLink: NSObject {
         queued.forEach(onMessage)
     }
 
-    fileprivate func didActivate(state: WCSessionActivationState, reachable: Bool, context: PlistBox, error: ErrorBox?) {
+    fileprivate func didActivate(state: WCSessionActivationState, reachable: Bool, context: PlistBox,
+                                 storedSent: PlistBox, error: ErrorBox?) {
         activationInFlight = false
         activationState = state
         isReachable = reachable
@@ -217,6 +225,13 @@ public final class WatchLink: NSObject {
             return
         }
         receive(context: context.value)
+        // After a relaunch, merge onto what the system kept from last time so
+        // the first update doesn't drop other producers' keys.
+        let seeded = WatchContextSeed.seed(stored: storedSent.value, lastSent: lastSentContext,
+                                           pending: pendingContext, pendingReplaces: pendingReplaces,
+                                           sentAtKey: Self.sentAtKey)
+        lastSentContext = seeded.base
+        pendingContext = seeded.pending
         flushContext()
         flushOutbox()
         onActivationComplete?(state)
@@ -254,9 +269,12 @@ extension WatchLink: WCSessionDelegate {
     ) {
         let reachable = session.isReachable
         let context = PlistBox(value: session.receivedApplicationContext)
+        // The last context this side sent, persisted by the system across launches.
+        let storedSent = PlistBox(value: activationState == .activated ? session.applicationContext : [:])
         let failure = error.map(ErrorBox.init)
         Task { @MainActor in
-            self.didActivate(state: activationState, reachable: reachable, context: context, error: failure)
+            self.didActivate(state: activationState, reachable: reachable, context: context,
+                             storedSent: storedSent, error: failure)
         }
     }
 
