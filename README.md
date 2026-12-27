@@ -311,7 +311,10 @@ Nassau and Celiador variants):
 - `updateContext(_:replacing:)` — merges keys into the application context, adds
   `sentAt` (so identical payloads still deliver), stays **pending until the session
   is activated** and, on iPhone, the watch app is installed; re-sent after switching
-  watches.
+  watches. After a relaunch the merge base is seeded on activation from the context
+  the system kept (`session.applicationContext`, minus `sentAt`), so the first update
+  doesn't drop keys other producers sent in an earlier launch; updates made before
+  activation are merged on top (a `replacing: true` update still replaces).
 - `send(_:reliable:)` — live `sendMessage` when reachable, otherwise (or on failure)
   `transferUserInfo`; queued in memory before activation. `reliable: false` = live only.
 - `onContext` / `onMessage` — handlers; anything received earlier is replayed.
@@ -561,6 +564,12 @@ Wire the settings store at the app entry point:
 Tagged releases; apps depend on it by URL + version (CI-safe — resolvable in Xcode
 Cloud, unlike a sibling local path). Use `Add Local…` only for local development,
 never in a committed project.
+
+**0.4.2 (unreleased)** — `WatchLink.updateContext` keeps other producers' keys
+after a relaunch: on activation the merge base is seeded from the context the
+system kept from the last launch, and updates made before activation merge on
+top of it (#5). Apps that re-sent their last context at launch to work around
+this can drop that. No API change.
 
 **0.4.1 (2026-12-23)** — Form-native settings rows: `VersionFormRow`,
 `LegalLinkFormRows`, the `LegalLink` enum and `LegalLinks.url(for:)`, for apps
